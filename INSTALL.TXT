@@ -1,0 +1,85 @@
+DIALMEGA  Mega Madness for The Major BBS v10              Install Guide v1.0.1
+==============================================================================
+
+A tile puzzle in ANSI: 24 tiles, one blank, and a high score list.
+Mega-Madness 3.10 (1992-1998) by Sirius Software, Inc.
+This version by Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  No runtimes, no activation code, no trial period.
+- Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
+
+UPGRADING
+Do the same as below, over the old version.  Players and settings are kept.
+The installer also carries your CNF changes over to the new DIALMEGA.MSG, and
+keeps the old file in DIALMEGA\BACKUP.  The zip does not: with it, set them
+again.  Scores of the 1990s version can't be used; everybody starts new.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALMEGA-v1.0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALMEGA-v1.0.1.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "Mega Madness" (for example under your games menu).  If the offline
+editor doesn't list it, add the page with Menu Magician while the BBS is
+running.  The audit trail shows DIALMEGA LOADED at startup.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALMEGA.DLL   the game
+    DIALMEGA.MDF   module definition
+    DIALMEGA.MSG   options and text (the BBS builds DIALMEGA.MCV from it)
+In C:\BBSV10\DIALMEGA:
+    DIALMEGA.TXT   this guide        DIALMEGA.RLN  release notes
+    DIALMRG.EXE    carries your edits of DIALMEGA.MSG over on an update
+    DIALUNIN.EXE   uninstaller, DIALINST.LOG what Setup did (installer only)
+Created by the game (in C:\BBSV10\DIALMEGA):
+    DIALMEGA.DAT   players and their boards
+    DIALMEGA.CFG   settings          DIALMEGA.LOG  only if turned on
+
+FIRST LOOK
+P plays.  The arrow keys move the blank; M changes that, so that they move a
+tile.  The board is won with the blank in the upper left corner and 1 to 24
+after it.  H shows the high scores, I explains the game, ? helps.
+
+SYSOP SETTINGS
+On the main menu, holders of the CFGKEY key (default SYSOP) have 1, Settings:
+the points for a game, how many tiles a new board may have in place, what the
+arrow keys move, colors, the joke of the original,
+the key to play, credits per minute, pages, a line at logon, audit trail and
+log file.  Changes are kept in DIALMEGA\DIALMEGA.CFG and work at once;
+nobody has to leave the game.  The same settings, with an explanation of
+each, are in DIALMEGA.MSG (CNF, "DIALMEGA Mega Madness" pages).  Set "Let the
+settings screen override these?" to NO to use only the CNF values.
+
+IF SOMETHING IS WRONG
+- DIALMEGA OLD DIALMEGA.MSG in the audit trail: a DIALMEGA.MSG from
+  another version is in the BBS folder.  Install the one from this release.
+- The game is not on the list of modules: is DIALMEGA.MDF in C:\BBSV10?
+- A caller is told to turn ANSI on: Account settings, ANSI, ON.
+
+UNINSTALL
+Settings > Apps > DIALMEGA > Uninstall, with the BBS shut down, or delete
+the files listed above.  Remove the menu page.
+
+SOURCES
+The source of Mega-Madness 3.10 and of the Sirius library; The Major BBS v10
+module SDK and Developer's Guide; the GSBL Windows Programmer's Guide;
+MBBSEmu (MSG numbering); ECMA-48 (ANSI); code page 437.
+
+CREDITS
+Mega-Madness 3.10 (1992-1998): Sirius Software, Inc. - the game and the
+library it is built on.  DIALMEGA: Marc (Dialsoft) - idea, requirements and
+testing - and Claude (Anthropic AI) - code, builds and tests.
